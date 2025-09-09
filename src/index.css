@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  --bg: 255 255 255;
+  --fg: 15 23 42;
+}
+html { scroll-behavior: smooth; }
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
